@@ -1,5 +1,7 @@
 # RedNote MCP
 
+> **Community preservation fork** of [iFurySt/RedNote-MCP](https://github.com/iFurySt/RedNote-MCP) · MIT License preserved · maintained by [tanbopiao](https://github.com/tanbopiao) · see [NOTICE](NOTICE) and [ACKNOWLEDGMENTS.md](ACKNOWLEDGMENTS.md)
+
 [![English](https://img.shields.io/badge/English-Click-yellow)](docs/README.en.md)
 [![简体中文](https://img.shields.io/badge/简体中文-点击查看-orange)](README.md)
 [![npm](https://img.shields.io/npm/v/rednote-mcp)](https://www.npmjs.com/package/rednote-mcp)
